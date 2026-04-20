@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F0F2F5;
+      display: flex;
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .frame {
+      width: 375px;
+      background: white;
+      border-radius: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      border: 4px solid #333;
+    }
+
+    .header {
+      background: #1A1A1A;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #1A1A1A;
+      border-bottom: 2px solid #EEE;
+      padding-bottom: 5px;
+    }
+
+    .box {
+      background: #F8F9FA;
+      border: 1px dashed #CCC;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 15px;
+    }
+
+    .label {
+      font-weight: bold;
+      font-size: 12px;
+      color: #666;
+      text-transform: uppercase;
+    }
+
+    .text {
+      font-size: 14px;
+      margin-top: 4px;
+      color: #333;
+    }
+
+    /* User Flow Styles */
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .circle {
+      width: 24px;
+      height: 24px;
+      background: #007AFF;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    .arrow {
+      text-align: center;
+      color: #007AFF;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="frame">
+    <div class="header">01_Жоба_басталуы</div>
+    <div class="content">
+      <h2>Жоба сипаттамасы</h2>
+      <div class="box">
+        <div class="label">Жоба атауы</div>
+        <div class="text">EduTech Store (Student Laptops)</div>
+      </div>
+      <div class="box">
+        <div class="label">Мәселе</div>
+        <div class="text">Студенттердің оқу бағытына (IT, Дизайн) сай техниканы таңдай алмауы және бюджет тапшылығы.
+        </div>
+      </div>
+      <div class="box">
+        <div class="label">Мақсатты аудитория</div>
+        <div class="text">17-25 жас аралығындағы ЖОО студенттері.</div>
+      </div>
+      <div class="box">
+        <div class="label">Негізгі мақсат</div>
+        <div class="text">Студенттік жеңілдікпен оңтайлы ноутбук тауып, онлайн тапсырыс беру.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="frame">
+    <div class="header">Пайдаланушы персонасы</div>
+    <div class="content" style="text-align: center;">
+      <div style="width: 80px; height: 80px; background: #DDD; border-radius: 50%; margin: 0 auto 10px;"></div>
+      <h3 style="margin: 0;">Дәурен, 19 жаста</h3>
+      <p style="color: #666; font-size: 14px;">IT-студент (2-курс)</p>
+
+      <div style="text-align: left; margin-top: 20px;">
+        <div class="box">
+          <div class="label">Мақсаттары</div>
+          <div class="text">• Программалауға шыдайтын ноутбук алу<br>• Бөліп төлеуді рәсімдеу</div>
+        </div>
+        <div class="box">
+          <div class="label">Қиындықтары</div>
+          <div class="text">• Техникалық параметрлерден шатасу<br>• Жоғары нарықтық бағалар</div>
+        </div>
+        <div class="box">
+          <div class="label">Құрылғы</div>
+          <div class="text">Мобильді қосымша (Android)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="frame">
+    <div class="header">User Flow (Сценарий)</div>
+    <div class="content">
+      <div class="step">
+        <div class="circle">1</div>
+        <div class="text">Қосымшаны ашу (Splash)</div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="step">
+        <div class="circle">2</div>
+        <div class="text">Басты бет (Студенттік жеңілдіктер)</div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="step">
+        <div class="circle">3</div>
+        <div class="text">Категория таңдау (IT/Programming)</div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="step">
+        <div class="circle">4</div>
+        <div class="text">Ноутбук карточкасын ашу</div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="step">
+        <div class="circle">5</div>
+        <div class="text">Себетке салу және ID растау</div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="step">
+        <div class="circle">6</div>
+        <div class="text">Төлем әдісін таңдау</div>
+      </div>
+      <div class="arrow">↓</div>
+      <div class="step">
+        <div class="circle">7</div>
+        <div class="text">Тапсырыс сәтті аяқталды</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
